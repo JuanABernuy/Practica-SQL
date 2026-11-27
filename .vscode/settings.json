@@ -18,6 +18,12 @@
             "driver": "SQLite",
             "name": "crash",
             "database": "${workspaceFolder:SQL_Clase}/bbdd/crash.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "parazoo",
+            "database": "${workspaceFolder:SQL_Clase}/bbdd/parazoo.db"
         }
     ]
 }
