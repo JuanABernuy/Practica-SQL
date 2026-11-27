@@ -1,0 +1,23 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "moviebig",
+            "database": "${workspaceFolder:SQL_Clase}/bbdd/moviebig.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "world",
+            "database": "${workspaceFolder:SQL_Clase}/bbdd/world.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "crash",
+            "database": "${workspaceFolder:SQL_Clase}/bbdd/crash.db"
+        }
+    ]
+}
